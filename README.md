@@ -62,7 +62,7 @@ git push -u origin main
 | **Name** | task-manager |
 | **Root Directory** | *(leave blank)* |
 | **Runtime** | Node |
-| **Build Command** | `cd client && npm install && npm run build && cd ../server && npm install && npm run build` |
+| **Build Command** | `npm run build` |
 | **Start Command** | `cd server && npm start` |
 | **Instance Type** | Free |
 
